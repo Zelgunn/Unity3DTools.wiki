@@ -1,4 +1,4 @@
 # Unity3DTools Wiki
 
 ## Triggers editor
-Triggers editor home
+[https://github.com/Zelgunn/Unity3DTools/wiki/Triggers-editor-Home](Trigger editor Home)
