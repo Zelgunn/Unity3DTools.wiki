@@ -1,5 +1,12 @@
 # Using the editor
+## Table of Contents
+1. [Opening the editor](#opening-the-editor)
+1. [Triggers](#1-triggers)
+1. [Routines](#2-routines)
+1. [Node editor](#3-node-editor)
+1. [Node browser](#4-node-browser)
 
+## Opening the editor
 Now that you are familiar with the core concepts of the Editor, let's open it:  
 Click the new button under "Window" on the toolbar, called "Triggers editor".
 ![Open-editor-menu](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/OpenEditor.png)
@@ -27,11 +34,26 @@ Five buttons are available per routine:
 * ![Delete icon](https://github.com/Zelgunn/Unity3DTools/blob/master/Triggers%20Editor/Editor/Triggers%20editor/Icons/Buttons/DeleteIcon.png) Delete : Removes the routine from the trigger
 
 ![Routines](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Routines-list.png)
-Note : The selected routine is highlighted in green.
+##### Note : The selected routine is highlighted in green.
 
 You can also rename the routine currently selected with the following text field (at the bottom of this panel):
 ![Routine name](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Routine-name.png)
+##### Note : Routines are created from the fourth panel : "Node browser"
 
 ## 3. Node editor
+When a routine is selected, you can parameter it with the Node editor, displayed at the bottom of the editor.  
+To add new nodes, you must use the Node browser (fourth panel).  
+
+You can connect node between by clicking one of the connectors and then dragging your mouse to the other connector. You can only connect an input connector (on the left of the node) to an output connector (on the right of the node) and only to a different node.  
+
+When an input is not connected, you can set its value manually. Some of the inputs use objects from the scene, you can drag item directly from the scene or from the hierarchy, or you can click on the little circle to browse the available objects.
+
+![Node editor](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Node-editor.png)
+One (and only one) of the node won't have any output and have a green outline, this is the final node.  
+You can delete a node by right-clicking on it and choosing "Delete node > Validate":
+![Node right click](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Node-right-click.png)  
+You can't delete a final node. If a node is eligible for becoming a final node, a second option (as shown in the previous image) will appear to do so.
 
 ## 4. Node browser
+
+![Node browser](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Node-browser.png)
