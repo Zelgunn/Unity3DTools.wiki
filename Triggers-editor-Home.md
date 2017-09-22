@@ -1,5 +1,12 @@
 # Triggers Editor Wiki
 
+## Table of Contents
+1. [Installation](#installation)
+1. [Concepts](#concepts)
+    1. [Triggers](#triggers)
+    1. [Routines](#routines)
+    1. [Nodes](#nodes)
+
 ## Installation
 1. If you don't already have Unity3D, you can download it [here](https://unity3d.com/get-unity/download).
 1. If you don't already have a project, create one.
