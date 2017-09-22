@@ -14,7 +14,8 @@ For example : When the player breaks a security glass, if the alarm is on, start
 This is a short example, some triggers will use more Events/Conditions/Actions.  
 ![A trigger](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/ATrigger.png)
 ### Routines
-#### Events
-#### Conditions
-#### Actions
+A routine can either be an Event, a Condition or an Action. A routine is made of Nodes, these nodes allows you to parameter the routine. For example, if an Action moves an item, you can parameter the item and the movement. The usage of nodes gives a lot of flexibility and offers more possibilities.
 ### Nodes
+There are four types of Nodes : Events, Conditions, Actions and Others.  
+A routine that is an Event/Condition/Action can only ends with an Event/Condition/Action node.  
+In general, is a node can't be used as an Event, a Condition or an Action, it is classified as "Other". Routines can't end with a node classified as "Other". Math operations, for example, are classified as "Other".
