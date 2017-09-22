@@ -18,4 +18,5 @@ A routine can either be an Event, a Condition or an Action. A routine is made of
 ### Nodes
 There are four types of Nodes : Events, Conditions, Actions and Others.  
 A routine that is an Event/Condition/Action can only ends with an Event/Condition/Action node.  
-In general, is a node can't be used as an Event, a Condition or an Action, it is classified as "Other". Routines can't end with a node classified as "Other". Math operations, for example, are classified as "Other".
+#### Other nodes
+In general, if a node cannot be used as an Event, a Condition or an Action, it is classified as "Other". Routines can't end with a node classified as "Other". Math operations, for example, are classified as "Other".
