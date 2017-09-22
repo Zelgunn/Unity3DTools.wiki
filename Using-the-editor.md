@@ -55,5 +55,14 @@ You can delete a node by right-clicking on it and choosing "Delete node > Valida
 You can't delete a final node. If a node is eligible for becoming a final node, a second option (as shown in the previous image) will appear to do so.
 
 ## 4. Node browser
+The node browser allows you to add nodes to a routine and to create a new routine based on a given node. Nodes are sorted in categories. Just like routines, nodes also have a type (Event/Condition/Action/Other), you can choose to filter which type you want to displayed with the drop-down menu at the top:  
+![Filter](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Node-browser-filter.png)
+
+As you can see, node have up to two buttons:  
+* ![Add](https://github.com/Zelgunn/Unity3DTools/blob/master/Triggers%20Editor/Editor/Triggers%20editor/Icons/Buttons/AddIcon.png) Add : Creates a new routine, containing this node (this node is set as the Final node)
+* ![Insert](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/InsertIcon16.png) Insert : Insert the node to the selected routine
+
+Note : The ![Add](https://github.com/Zelgunn/Unity3DTools/blob/master/Triggers%20Editor/Editor/Triggers%20editor/Icons/Buttons/AddIcon.png) "Add" button is not available if the type of the node is "Other" (it can't be a final node).  
+Note : The ![Insert](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/InsertIcon16.png) "Insert" button is not available if no routine is selected.
 
 ![Node browser](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Node-browser.png)
