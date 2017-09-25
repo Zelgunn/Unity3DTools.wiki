@@ -2,7 +2,7 @@
 
 ## Table of contents
 1. [How to create a custom node](#how-to-create-a-custom-node)
-1. [How to create a category](#how-to-create-a-category)
+1. [How to create a custom category](#how-to-create-a-custom-category)
      * [Subcategories](#subcategories)
 1. [Custom node advanced options](#custom-node-advanced-options)
      * [Input/Output names](#inputoutput-names)
@@ -23,7 +23,7 @@ There are 3 mandatory parameters and 1 optional for this attribute. The first pa
 With the above code, you obtain this result:  
 ![ExampleNode_1](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Extending/ExampleNode_1_Basics.png) ![NBrowser_2](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Extending/NBrowser_2.png)
 
-## How to create a category
+## How to create a custom category
 As you can see in above illustration, a new category appeared and it uses the default icon (the wheel). You can create a category by just creating a node with this category, here I created the category "Example".  
 You may have noticed that other categories have custom icons, that are displayed in different places in the editor. You can also add custom icons to your own categories, by creating a "Node category" asset in your project:  
 ![Create node category](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Extending/Project-CreateNodeCategory.png)  
