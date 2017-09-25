@@ -1,5 +1,12 @@
 # Extending the editor
 
+## Table of contents
+1. [How to create a custom node](#how-to-create-a-custom-node)
+1. [How to create a category](#how-to-create-a-category)
+     * [Subcategories](#subcategories)
+1. [Custom node advanced options](#custom-node-advanced-options)
+     * [Input/Output names](#inputoutput-names)
+
 ## How to create a custom node
 When you first open the editor, your node browser will look like that:  
 ![NodeBrowser_1](https://github.com/Zelgunn/Unity3DTools/blob/master/Illustrations/Triggers-Editor/Extending/NBrowser_1.png)
